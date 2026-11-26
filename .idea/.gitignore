@@ -1,0 +1,11 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+.gradle/
+.idea/
+build/
+**/build/
+.kotlin/
+local.properties
+*.apk
+google-services.json
